@@ -1,0 +1,11 @@
+.venv/
+venv_mlops/
+__pycache__/
+*.pyc
+.env
+logs/
+preuves/
+registry/current_model.*
+registry/metadata.json
+models/churn_model_*.joblib
+models/model.joblib
